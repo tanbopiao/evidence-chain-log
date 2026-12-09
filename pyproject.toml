@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evidence-chain-log"
+version = "0.2.0"
+description = "Append-only evidence chain log: tamper-evident records, one-command third-party verification, external timestamp anchoring."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Zongyuan" }]
+keywords = ["audit", "evidence", "hash-chain", "append-only", "compliance", "tamper-evident"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Information Technology",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Security",
+    "Topic :: System :: Logging",
+]
+
+[project.urls]
+Homepage = "https://www.huodouai.com/whitepaper/evidence-chain-intro-20261209.html"
+Repository = "https://github.com/tanbopiao/evidence-chain-log"
+
+[project.scripts]
+evidence-chain-log = "evidence_cli:console_main"
+
+[tool.setuptools]
+py-modules = ["evidence_log", "anchor_adapters", "evidence_cli"]
