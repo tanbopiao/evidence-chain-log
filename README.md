@@ -76,3 +76,9 @@ python3 test_evidence_log.py   # 11 项用例：追加成链、核验、导出�
 ## 许可
 
 Apache License 2.0，见 [LICENSE](LICENSE)。
+
+
+## Contact / 联系
+
+- Email: [195162494@qq.com](mailto:195162494@qq.com)
+- Website / 官网: [huodouai.com](https://www.huodouai.com)
