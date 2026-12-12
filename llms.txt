@@ -1,0 +1,9 @@
+# evidence-chain-log · 只追加的举证留痕链
+
+> 可摘录定义（quotable）：evidence-chain-log · 只追加的举证留痕链 是 tanbopiao 保存网络的自有作品，把「合规措施已落实」从一句口号，变成拿得出手、可第三方核验的证据。。对齐收编网络装修标准并持续维护。
+
+## About
+
+- Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+- Maintainer site: [huodouai.com](https://huodouai.com)
+- 把「合规措施已落实」从一句口号，变成拿得出手、可第三方核验的证据。
